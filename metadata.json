@@ -1,0 +1,6 @@
+{
+  "name": "Quick Notes",
+  "description": "A full-stack Quick Notes web application built with Python Flask, SQLite3, HTML5, CSS3, and Vanilla JavaScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
